@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="description" content="Portfolio of Ola Totonji, Creative Graphic Designer specializing in branding and visual storytelling." />
+    <title>Ola Totonji - Creative Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-inner">
+        <a class="brand" href="#">OLA TOTONJI</a>
+        <nav aria-label="Main navigation">
+          <a href="#work">Works</a>
+          <a href="#about">About</a>
+          <a class="contact-link" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-content reveal">
+          <div class="experience">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg>
+            <span>Over 8 years of experience • Portfolio 2026</span>
+          </div>
+          <h1>Crafting visual stories through <em>branding</em> &amp; bold direction.</h1>
+          <p>Creative graphic designer with over 8 years of experience specializing in branding and visual storytelling. Driven by a passion for design and a commitment to pushing creative boundaries to achieve exceptional results.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore Projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="work" id="work">
+        <div class="filters" aria-label="Project categories"></div>
+        <div class="grid" id="projects-grid"></div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="footer-inner">
+        <div class="footer-message">
+          <h2>Let&apos;s create something memorable.</h2>
+          <p>Available for branding, social media direction, and custom editorial identity projects.</p>
+        </div>
+        <div class="contact-links">
+          <a href="tel:+963933962550"><span class="contact-icon">◉</span><span>+963 933 962 550</span></a>
+          <a href="https://instagram.com/olatotonji" target="_blank" rel="noopener noreferrer"><span class="contact-icon">◎</span><span>@olatotonji</span></a>
+          <a href="https://www.behance.net/lovelyola752af" target="_blank" rel="noopener noreferrer"><span class="contact-icon">Bē</span><span>Behance</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Ola Totonji. All rights reserved.</span>
+        <span>Designed with clarity</span>
+      </div>
+    </footer>
+
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal-dialog" role="document">
+        <button class="modal-close" type="button" aria-label="Close project">×</button>
+        <div class="modal-image-wrap"><img id="modal-image" src="" alt="" /></div>
+        <div class="modal-meta">
+          <span id="modal-category"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-description"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
